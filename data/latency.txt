@@ -1,4 +1,4 @@
-# host: Linux x86_64, 4 CPUs, 2026-11-09T10:51Z
+# host: Linux x86_64, 4 CPUs, 2026-11-16T10:34Z
 # workload: 20000 ticks, one every 100us, first 1000 samples per path dropped as warm-up
-RESULT path=shm n=19000 mean_ns=129 min_ns=80 p50_ns=106 p90_ns=150 p99_ns=299 p999_ns=1824 max_ns=91866
-RESULT path=tcp n=19000 mean_ns=45555 min_ns=20991 p50_ns=35547 p90_ns=40638 p99_ns=72276 p999_ns=3974803 max_ns=7086003
+RESULT path=shm n=19000 mean_ns=139 min_ns=36 p50_ns=66 p90_ns=76 p99_ns=96 p999_ns=4783 max_ns=397476
+RESULT path=tcp n=19000 mean_ns=17075 min_ns=12349 p50_ns=16285 p90_ns=17606 p99_ns=22634 p999_ns=216467 max_ns=441793

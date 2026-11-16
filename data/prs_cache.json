@@ -43,6 +43,8 @@
    "closed_at": "2026-11-07T00:53:10Z",
    "assignee": null,
    "author_association": "OWNER",
+   "issue_field_values": [],
+   "type": null,
    "active_lock_reason": null,
    "draft": false,
    "pull_request": {
@@ -425,6 +427,8 @@
    "closed_at": "2024-09-26T13:09:29Z",
    "assignee": null,
    "author_association": "CONTRIBUTOR",
+   "issue_field_values": [],
+   "type": null,
    "active_lock_reason": null,
    "draft": false,
    "pull_request": {
