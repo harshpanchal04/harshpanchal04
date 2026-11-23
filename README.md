@@ -101,7 +101,7 @@ De-duplicate within a day, never across days: a key that changed on two days has
 <!-- upstream:start -->
 | merged | repo | pull request |
 |---|---|---|
-| 2026-08-13 | `freeCodeCamp-Summer-Cohort-2026/datalens` | [#31 feat: add --verbose flag to datalens clean command](https://github.com/freeCodeCamp-Summer-Cohort-2026/datalens/pull/31) |
+| 2026-08-13 | `spellware/fcc-summer-cohort-26-datalens` | [#31 feat: add --verbose flag to datalens clean command](https://github.com/spellware/fcc-summer-cohort-26-datalens/pull/31) |
 | 2025-04-17 | `aristotle-ai/RagaAI-Catalyst` | [#128 Create Quickstart.md](https://github.com/aristotle-ai/RagaAI-Catalyst/pull/128) |
 | 2024-09-26 | `Vishesh-Paliwal/Shatranj` | [#5 Implemented Queen Piece moveTo method](https://github.com/Vishesh-Paliwal/Shatranj/pull/5) |
 <!-- upstream:end -->

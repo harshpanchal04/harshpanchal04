@@ -73,12 +73,12 @@
    "score": 1.0
   },
   {
-   "url": "https://api.github.com/repos/freeCodeCamp-Summer-Cohort-2026/datalens/issues/31",
-   "repository_url": "https://api.github.com/repos/freeCodeCamp-Summer-Cohort-2026/datalens",
-   "labels_url": "https://api.github.com/repos/freeCodeCamp-Summer-Cohort-2026/datalens/issues/31/labels{/name}",
-   "comments_url": "https://api.github.com/repos/freeCodeCamp-Summer-Cohort-2026/datalens/issues/31/comments",
-   "events_url": "https://api.github.com/repos/freeCodeCamp-Summer-Cohort-2026/datalens/issues/31/events",
-   "html_url": "https://github.com/freeCodeCamp-Summer-Cohort-2026/datalens/pull/31",
+   "url": "https://api.github.com/repos/spellware/fcc-summer-cohort-26-datalens/issues/31",
+   "repository_url": "https://api.github.com/repos/spellware/fcc-summer-cohort-26-datalens",
+   "labels_url": "https://api.github.com/repos/spellware/fcc-summer-cohort-26-datalens/issues/31/labels{/name}",
+   "comments_url": "https://api.github.com/repos/spellware/fcc-summer-cohort-26-datalens/issues/31/comments",
+   "events_url": "https://api.github.com/repos/spellware/fcc-summer-cohort-26-datalens/issues/31/events",
+   "html_url": "https://github.com/spellware/fcc-summer-cohort-26-datalens/pull/31",
    "id": 5145153768,
    "node_id": "PR_kwDOTvA77s7-xXbR",
    "number": 31,
@@ -120,15 +120,15 @@
    "active_lock_reason": null,
    "draft": false,
    "pull_request": {
-    "url": "https://api.github.com/repos/freeCodeCamp-Summer-Cohort-2026/datalens/pulls/31",
-    "html_url": "https://github.com/freeCodeCamp-Summer-Cohort-2026/datalens/pull/31",
-    "diff_url": "https://github.com/freeCodeCamp-Summer-Cohort-2026/datalens/pull/31.diff",
-    "patch_url": "https://github.com/freeCodeCamp-Summer-Cohort-2026/datalens/pull/31.patch",
+    "url": "https://api.github.com/repos/spellware/fcc-summer-cohort-26-datalens/pulls/31",
+    "html_url": "https://github.com/spellware/fcc-summer-cohort-26-datalens/pull/31",
+    "diff_url": "https://github.com/spellware/fcc-summer-cohort-26-datalens/pull/31.diff",
+    "patch_url": "https://github.com/spellware/fcc-summer-cohort-26-datalens/pull/31.patch",
     "merged_at": "2026-08-13T20:17:30Z"
    },
    "body": "Closes #4\r\n\r\n## What this PR does\r\nAdds a `--verbose` flag to the `datalens clean` command that prints detailed information about the data cleaning pipeline operations. \r\n\r\n## Changes made\r\n* **`datalens/cleaning.py`**: Updated `clean_data()` to accept a `verbose` boolean. When `True`, the function computes and returns a dictionary of metrics alongside the cleaned DataFrame (tracking duplicates removed, rows/columns handled for missing values, and coerced dtypes). The default `verbose=False` behavior is unchanged so all existing tests remain green.\r\n* **`datalens/cli.py`**: Added the `@click.option` for `--verbose` to the `clean` command. If the user passes the flag, it unpacks the details dictionary and prints a formatted summary to the console.\r\n\r\n## Acceptance criteria met\r\n- [x] `datalens clean data.csv --verbose` prints extra details (duplicates, missing values handled, coerced dtypes).\r\n- [x] Without `--verbose`, output is unchanged from current behavior.\r\n- [x] The underlying logic for computing details lives entirely in `datalens/cleaning.py` (not inline in the CLI), preserving testability.\r\n- [x] `pytest` passes locally.\r\n",
    "reactions": {
-    "url": "https://api.github.com/repos/freeCodeCamp-Summer-Cohort-2026/datalens/issues/31/reactions",
+    "url": "https://api.github.com/repos/spellware/fcc-summer-cohort-26-datalens/issues/31/reactions",
     "total_count": 0,
     "+1": 0,
     "-1": 0,
@@ -139,7 +139,7 @@
     "rocket": 0,
     "eyes": 0
    },
-   "timeline_url": "https://api.github.com/repos/freeCodeCamp-Summer-Cohort-2026/datalens/issues/31/timeline",
+   "timeline_url": "https://api.github.com/repos/spellware/fcc-summer-cohort-26-datalens/issues/31/timeline",
    "performed_via_github_app": null,
    "state_reason": null,
    "score": 1.0
