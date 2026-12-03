@@ -12,12 +12,12 @@
 <line x1="779.0" y1="78" x2="779.0" y2="380" stroke="#eaeef2" stroke-dasharray="2 4"/>
 <text x="779.0" y="70" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace" font-size="11" fill="#59636e">2027</text>
 <text x="24" y="70" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace" font-size="11" fill="#59636e">service · operation</text>
-<line x1="754.7" y1="78" x2="754.7" y2="380" stroke="#1a7f37" stroke-width="1.5" stroke-dasharray="4 3"/>
-<text x="754.7" y="392" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace" font-size="10" fill="#1a7f37">now</text>
+<line x1="766.8" y1="78" x2="766.8" y2="380" stroke="#1a7f37" stroke-width="1.5" stroke-dasharray="4 3"/>
+<text x="766.8" y="392" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace" font-size="10" fill="#1a7f37">now</text>
 <rect x="24" y="84" width="4" height="16" rx="1" fill="#6e7781"/>
 <text x="34" y="96" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace" font-size="12.5" fill="#1f2328">edu<tspan fill="#59636e"> cs.undergrad</tspan></text>
-<rect x="268.0" y="83" width="486.7" height="14" rx="3" fill="#6e7781" opacity="0.35"><animate attributeName="width" values="0;0;486.7" keyTimes="0;0.214;1" dur="0.70s" fill="freeze" calcMode="spline" keySplines="0 0 1 1;0.2 0.8 0.2 1"/></rect>
-<text x="761.7" y="94" text-anchor="start" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace" font-size="11" fill="#59636e" stroke="#ffffff" stroke-width="4" paint-order="stroke" stroke-linejoin="round" opacity="1">3.3 y / 4 y<animate attributeName="opacity" values="0;0;1" keyTimes="0;0.579;1" dur="0.95s" fill="freeze"/></text>
+<rect x="268.0" y="83" width="498.8" height="14" rx="3" fill="#6e7781" opacity="0.35"><animate attributeName="width" values="0;0;498.8" keyTimes="0;0.214;1" dur="0.70s" fill="freeze" calcMode="spline" keySplines="0 0 1 1;0.2 0.8 0.2 1"/></rect>
+<text x="773.8" y="94" text-anchor="start" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace" font-size="11" fill="#59636e" stroke="#ffffff" stroke-width="4" paint-order="stroke" stroke-linejoin="round" opacity="1">3.4 y / 4 y<animate attributeName="opacity" values="0;0;1" keyTimes="0;0.579;1" dur="0.95s" fill="freeze"/></text>
 <text x="268.0" y="111" font-size="11" fill="#59636e" stroke="#ffffff" stroke-width="4" paint-order="stroke" stroke-linejoin="round" opacity="1">Scaler School of Technology · BITS Pilani (B.Sc. CS)<animate attributeName="opacity" values="0;0;1" keyTimes="0;0.529;1" dur="0.85s" fill="freeze"/></text>
 <path d="M29 118 v22 h8" fill="none" stroke="#d0d7de"/>
 <rect x="38" y="128" width="4" height="16" rx="1" fill="#8250df"/>
@@ -46,9 +46,9 @@
 <path d="M29 294 v22 h8" fill="none" stroke="#d0d7de"/>
 <rect x="38" y="304" width="4" height="16" rx="1" fill="#1a7f37"/>
 <text x="48" y="316" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace" font-size="12.5" fill="#1f2328">fam<tspan fill="#59636e"> data-eng.intern</tspan></text>
-<rect x="742.5" y="303" width="12.2" height="14" rx="3" fill="#1a7f37" opacity="0.95"><animate attributeName="width" values="0;0;12.2" keyTimes="0;0.577;1" dur="1.30s" fill="freeze" calcMode="spline" keySplines="0 0 1 1;0.2 0.8 0.2 1"/></rect>
-<text x="761.7" y="314" text-anchor="start" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace" font-size="11" fill="#59636e" stroke="#ffffff" stroke-width="4" paint-order="stroke" stroke-linejoin="round" opacity="1">ongoing<animate attributeName="opacity" values="0;0;1" keyTimes="0;0.742;1" dur="1.55s" fill="freeze"/></text>
-<circle cx="754.7" cy="310" r="4" fill="#1a7f37"><animate attributeName="opacity" values="1;0.25;1" dur="1.6s" repeatCount="indefinite"/></circle>
+<rect x="742.5" y="303" width="24.3" height="14" rx="3" fill="#1a7f37" opacity="0.95"><animate attributeName="width" values="0;0;24.3" keyTimes="0;0.577;1" dur="1.30s" fill="freeze" calcMode="spline" keySplines="0 0 1 1;0.2 0.8 0.2 1"/></rect>
+<text x="773.8" y="314" text-anchor="start" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace" font-size="11" fill="#59636e" stroke="#ffffff" stroke-width="4" paint-order="stroke" stroke-linejoin="round" opacity="1">ongoing<animate attributeName="opacity" values="0;0;1" keyTimes="0;0.742;1" dur="1.55s" fill="freeze"/></text>
+<circle cx="766.8" cy="310" r="4" fill="#1a7f37"><animate attributeName="opacity" values="1;0.25;1" dur="1.6s" repeatCount="indefinite"/></circle>
 <text x="537.8" y="331" font-size="11" fill="#59636e" stroke="#ffffff" stroke-width="4" paint-order="stroke" stroke-linejoin="round" opacity="1">lakehouse: Spark on EKS, Airflow, Trino, Kubernetes<animate attributeName="opacity" values="0;0;1" keyTimes="0;0.724;1" dur="1.45s" fill="freeze"/></text>
 <path d="M414.0 345 l5 5 l-5 5 l-5 -5 z" fill="#9a6700" opacity="1"><animate attributeName="opacity" values="0;0;1" keyTimes="0;0.692;1" dur="1.30s" fill="freeze"/></path>
 <text x="423.0" y="354" text-anchor="start" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace" font-size="11" fill="#9a6700" stroke="#ffffff" stroke-width="4" paint-order="stroke" stroke-linejoin="round" opacity="1">2nd @ Accel Atoms &#x27;24<animate attributeName="opacity" values="0;0;1" keyTimes="0;0.692;1" dur="1.30s" fill="freeze"/></text>
