@@ -1,31 +1,34 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="880" height="262" viewBox="0 0 880 262" role="img" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif">
 <rect x="0.5" y="0.5" width="879" height="261" rx="10" fill="#0d1117" stroke="#30363d"/>
-<text x="24" y="34" font-size="15" font-weight="600" fill="#e6edf3">One tick, two paths: <tspan font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace" fill="#3fb950">p50 110 ns</tspan> vs <tspan font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace" fill="#58a6ff">20 µs</tspan><tspan fill="#8b949e" font-weight="400"> (178× faster over shared memory)</tspan></text>
+<text x="24" y="34" font-size="15" font-weight="600" fill="#e6edf3">One tick, two paths: <tspan font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace" fill="#3fb950">p50 62 ns</tspan> vs <tspan font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace" fill="#58a6ff">18 µs</tspan><tspan fill="#8b949e" font-weight="400"> (288× faster over shared memory)</tspan></text>
 <text x="24" y="54" font-size="11.5" fill="#8b949e">Lock-free SPSC ring in POSIX shared memory vs the same tick as JSON over TCP. Latency = receive − send, both on CLOCK_MONOTONIC.</text>
 <line x1="250.0" y1="76" x2="250.0" y2="196" stroke="#21262d"/>
 <text x="250.0" y="212" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace" font-size="10.5" fill="#8b949e">10 ns</text>
-<line x1="400.5" y1="76" x2="400.5" y2="196" stroke="#21262d"/>
-<text x="400.5" y="212" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace" font-size="10.5" fill="#8b949e">100 ns</text>
-<line x1="551.0" y1="76" x2="551.0" y2="196" stroke="#21262d"/>
-<text x="551.0" y="212" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace" font-size="10.5" fill="#8b949e">1 µs</text>
-<line x1="701.5" y1="76" x2="701.5" y2="196" stroke="#21262d"/>
-<text x="701.5" y="212" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace" font-size="10.5" fill="#8b949e">10 µs</text>
+<line x1="370.4" y1="76" x2="370.4" y2="196" stroke="#21262d"/>
+<text x="370.4" y="212" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace" font-size="10.5" fill="#8b949e">100 ns</text>
+<line x1="490.8" y1="76" x2="490.8" y2="196" stroke="#21262d"/>
+<text x="490.8" y="212" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace" font-size="10.5" fill="#8b949e">1 µs</text>
+<line x1="611.2" y1="76" x2="611.2" y2="196" stroke="#21262d"/>
+<text x="611.2" y="212" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace" font-size="10.5" fill="#8b949e">10 µs</text>
+<line x1="731.6" y1="76" x2="731.6" y2="196" stroke="#21262d"/>
+<text x="731.6" y="212" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace" font-size="10.5" fill="#8b949e">100 µs</text>
 <line x1="852.0" y1="76" x2="852.0" y2="196" stroke="#21262d"/>
-<text x="852.0" y="212" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace" font-size="10.5" fill="#8b949e">100 µs</text>
+<text x="852.0" y="212" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace" font-size="10.5" fill="#8b949e">1 ms</text>
 <text x="24" y="108" font-size="13" font-weight="600" fill="#e6edf3">shared memory</text>
 <text x="24" y="123" font-size="11" fill="#8b949e">lock-free SPSC, busy-poll</text>
-<line x1="367.1" y1="112" x2="648.4" y2="112" stroke="#3fb950" stroke-width="1.5" opacity="1"><animate attributeName="opacity" values="0;0;1" keyTimes="0;0.333;1" dur="0.60s" fill="freeze"/></line>
-<rect x="406.7" y="105" width="51.3" height="14" rx="3" fill="#3fb950" opacity="0.9"><animate attributeName="width" values="0;0;51.3" keyTimes="0;0.267;1" dur="0.75s" fill="freeze" calcMode="spline" keySplines="0 0 1 1;0.2 0.8 0.2 1"/></rect>
-<circle cx="406.7" cy="112" r="5" fill="#0d1117" stroke="#3fb950" stroke-width="2"/>
-<text x="406.7" y="98" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace" font-size="10.5" fill="#3fb950" opacity="1">p50 110 ns<animate attributeName="opacity" values="0;0;1" keyTimes="0;0.636;1" dur="1.10s" fill="freeze"/></text>
-<text x="458.0" y="136" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace" font-size="10.5" fill="#3fb950" opacity="1">p99 241 ns<animate attributeName="opacity" values="0;0;1" keyTimes="0;0.636;1" dur="1.10s" fill="freeze"/></text>
-<text x="648.4" y="98" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace" font-size="10.5" fill="#3fb950" opacity="1">p99.9 4.4 µs<animate attributeName="opacity" values="0;0;1" keyTimes="0;0.636;1" dur="1.10s" fill="freeze"/></text>
+<line x1="309.2" y1="112" x2="493.5" y2="112" stroke="#3fb950" stroke-width="1.5" opacity="1"><animate attributeName="opacity" values="0;0;1" keyTimes="0;0.333;1" dur="0.60s" fill="freeze"/></line>
+<rect x="345.4" y="105" width="26.0" height="14" rx="3" fill="#3fb950" opacity="0.9"><animate attributeName="width" values="0;0;26.0" keyTimes="0;0.267;1" dur="0.75s" fill="freeze" calcMode="spline" keySplines="0 0 1 1;0.2 0.8 0.2 1"/></rect>
+<circle cx="345.4" cy="112" r="5" fill="#0d1117" stroke="#3fb950" stroke-width="2"/>
+<text x="345.4" y="98" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace" font-size="10.5" fill="#3fb950" opacity="1">p50 62 ns<animate attributeName="opacity" values="0;0;1" keyTimes="0;0.636;1" dur="1.10s" fill="freeze"/></text>
+<text x="371.4" y="136" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace" font-size="10.5" fill="#3fb950" opacity="1">p99 102 ns<animate attributeName="opacity" values="0;0;1" keyTimes="0;0.636;1" dur="1.10s" fill="freeze"/></text>
+<text x="493.5" y="98" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace" font-size="10.5" fill="#3fb950" opacity="1">p99.9 1.1 µs<animate attributeName="opacity" values="0;0;1" keyTimes="0;0.636;1" dur="1.10s" fill="freeze"/></text>
 <text x="24" y="164" font-size="13" font-weight="600" fill="#e6edf3">TCP + JSON</text>
 <text x="24" y="179" font-size="11" fill="#8b949e">kernel socket, blocking read</text>
-<line x1="741.8" y1="168" x2="802.1" y2="168" stroke="#58a6ff" stroke-width="1.5" opacity="1"><animate attributeName="opacity" values="0;0;1" keyTimes="0;0.579;1" dur="0.95s" fill="freeze"/></line>
-<rect x="745.4" y="161" width="26.6" height="14" rx="3" fill="#58a6ff" opacity="0.9"><animate attributeName="width" values="0;0;26.6" keyTimes="0;0.500;1" dur="1.10s" fill="freeze" calcMode="spline" keySplines="0 0 1 1;0.2 0.8 0.2 1"/></rect>
-<circle cx="745.4" cy="168" r="5" fill="#0d1117" stroke="#58a6ff" stroke-width="2"/>
-<text x="745.4" y="154" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace" font-size="10.5" fill="#58a6ff" opacity="1">p50 20 µs<animate attributeName="opacity" values="0;0;1" keyTimes="0;0.724;1" dur="1.45s" fill="freeze"/></text>
-<text x="772.0" y="192" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace" font-size="10.5" fill="#58a6ff" opacity="1">p99 29 µs<animate attributeName="opacity" values="0;0;1" keyTimes="0;0.724;1" dur="1.45s" fill="freeze"/></text>
-<text x="24" y="244" font-size="11" fill="#8b949e">20,000 ticks, one every 100 µs · 19,000 samples per path after warm-up · Linux x86_64, 4 CPUs, 2026-12-14T18:25Z</text>
+<line x1="632.5" y1="168" x2="745.4" y2="168" stroke="#58a6ff" stroke-width="1.5" opacity="1"><animate attributeName="opacity" values="0;0;1" keyTimes="0;0.579;1" dur="0.95s" fill="freeze"/></line>
+<rect x="641.5" y="161" width="23.9" height="14" rx="3" fill="#58a6ff" opacity="0.9"><animate attributeName="width" values="0;0;23.9" keyTimes="0;0.500;1" dur="1.10s" fill="freeze" calcMode="spline" keySplines="0 0 1 1;0.2 0.8 0.2 1"/></rect>
+<circle cx="641.5" cy="168" r="5" fill="#0d1117" stroke="#58a6ff" stroke-width="2"/>
+<text x="641.5" y="154" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace" font-size="10.5" fill="#58a6ff" opacity="1">p50 18 µs<animate attributeName="opacity" values="0;0;1" keyTimes="0;0.724;1" dur="1.45s" fill="freeze"/></text>
+<text x="665.5" y="192" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace" font-size="10.5" fill="#58a6ff" opacity="1">p99 28 µs<animate attributeName="opacity" values="0;0;1" keyTimes="0;0.724;1" dur="1.45s" fill="freeze"/></text>
+<text x="745.4" y="154" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace" font-size="10.5" fill="#58a6ff" opacity="1">p99.9 130 µs<animate attributeName="opacity" values="0;0;1" keyTimes="0;0.724;1" dur="1.45s" fill="freeze"/></text>
+<text x="24" y="244" font-size="11" fill="#8b949e">20,000 ticks, one every 100 µs · 19,000 samples per path after warm-up · Linux x86_64, 4 CPUs, 2026-12-21T10:00Z</text>
 </svg>
